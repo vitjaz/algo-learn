@@ -3,6 +3,7 @@ name: Build & Deploy to VPS
 on:
   push:
     branches: [master]
+  workflow_dispatch:
 
 env:
   REGISTRY: ghcr.io
